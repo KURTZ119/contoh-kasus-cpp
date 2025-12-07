@@ -1,0 +1,9 @@
+Setiap kalian ingin menggunakan kode dari file terpisah
+gunakan file header yang berekstensi *.h agar bisa di akses dari
+file kode lain
+
+contoh cara untuk menjalankan / compile:
+
+g++ [--file-1] [--file-2] -o [=hasil]
+
+g++ kode_impor.cpp kode_ekspor.cpp -o cuy
